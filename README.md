@@ -1,6 +1,6 @@
 # Aura Tasks
 
-[![Deploy to Cloudflare][cloudflarebutton]]
+[![Deploy to Cloudflare][![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/Zeyuzhao/aura-tasks-elegant-task-management)]
 
 A modern, full-stack task management application built with React, Tailwind CSS, and Cloudflare Workers. This project provides a responsive UI with shadcn/ui components, API routes powered by Hono, and seamless deployment to Cloudflare Pages and Workers.
 
@@ -112,7 +112,7 @@ Or manually:
 
 Your app will be live at `https://aura-tasks-szqb8g7anns7depl7k3m0.<your-subdomain>.workers.dev`.
 
-[Deploy to Cloudflare][cloudflarebutton]
+[Deploy to Cloudflare][![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/Zeyuzhao/aura-tasks-elegant-task-management)
 
 **Custom Domain**: Update `wrangler.jsonc` with your route and run `wrangler deploy`.
 
